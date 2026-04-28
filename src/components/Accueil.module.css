@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  gap: 40px;
+}
+
+.left img {
+  width: 500px;
+  border-radius: 10px;
+}
+
+.right {
+  max-width: 500px;
+}
+
+.right h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.right p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+}

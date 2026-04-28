@@ -1,0 +1,58 @@
+.header {
+  background-color: gray;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+/* LEFT */
+.logo {
+  width: 80px;
+}
+
+/* CENTER */
+.centerSection {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.title {
+  color: white;
+  font-size: 28px;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.navLink {
+  color: white;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  opacity: 0.8;
+}
+
+/* RIGHT */
+.rightSection {
+  display: flex;
+  align-items: center;
+}
+
+.connectionBtn {
+  background-color: white;
+  color: blue;
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
